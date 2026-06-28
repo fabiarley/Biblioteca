@@ -5,9 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class BibiliotecaApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(BibiliotecaApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(BibiliotecaApplication.class, args);
+    }
 }
